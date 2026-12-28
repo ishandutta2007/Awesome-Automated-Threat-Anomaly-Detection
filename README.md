@@ -112,6 +112,9 @@ Explore the top open-source threat detection, anomaly detection, behavioral hunt
 * 🤖 [**AiSOC**](https://github.com/beenuar/AiSOC) [![GitHub_Stars](https://img.shields.io/github/stars/beenuar/AiSOC?style=social&color=white)](https://github.com/beenuar/AiSOC/stargazers)  
   Open-source AI-native Security Operations Center platform with multi-agent triage, ML alert fusion (LightGBM, Isolation Forest), automated UEBA, threat intel polling, and an MCP server for AI IDEs.
 
+* 🛡️ [**Vigil**](https://github.com/Vigil-SOC/vigil) [![GitHub_Stars](https://img.shields.io/github/stars/Vigil-SOC/vigil?style=social&color=white)](https://github.com/Vigil-SOC/vigil/stargazers)  
+  100% open source (Apache 2.0) agentic AI SOC that triages, investigates and hunts over findings from your existing detections through MCP integrations, with Markdown workflows, an append-only run ledger, and an optional behavioral anomaly model (LogLM).
+
 * 📡 [**Suricata**](https://github.com/OISF/suricata) [![GitHub_Stars](https://img.shields.io/github/stars/OISF/suricata?style=social&color=white)](https://github.com/OISF/suricata/stargazers)  
   High-performance Network IDS, IPS, and network security monitoring engine with multi-threading, deep packet inspection, and native support for automated anomaly detection rules.
 
